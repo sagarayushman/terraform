@@ -4,7 +4,7 @@ provider "aws" {
 
 resource "aws_instance" "example" {
     ami           = "ami-0b6c6ebed2801a5cb"  # Specify an appropriate AMI ID
-    instance_type = "t2.micro"
+    instance_type = "t3.micro"
     subnet_id = "subnet-0017716a1a8e1cb45"
     key_name = "TerraformAWS"
 }
